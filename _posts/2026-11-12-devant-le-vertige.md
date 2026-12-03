@@ -6,7 +6,7 @@ date: 2026-11-12 20:00:00 +0300
 author: Armelle
 image: 'images/devant-nous-le-vertige-cover.jpg'
 tags: ["Roman","Adolescence","Amour","Etudes"]
-featured: true
+featured: false
 toc: true
 ---
 
