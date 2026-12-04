@@ -6,7 +6,7 @@ date: 2026-11-16 20:00:00 +0300
 author: Armelle
 image: 'images/vive-lhiver-cover.jpg'
 tags: ["Hiver","Saison","Animaux"]
-featured: true
+featured: false
 toc: true
 ---
 

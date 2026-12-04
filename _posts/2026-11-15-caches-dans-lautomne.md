@@ -6,7 +6,7 @@ date: 2026-11-15 20:00:00 +0300
 author: Armelle
 image: 'images/caches-dans-lautomne-cover.jpg'
 tags: ["Automne","Cherche et trouve","Lunettes 3D","Saison"]
-featured: true
+featured: false
 toc: true
 ---
 

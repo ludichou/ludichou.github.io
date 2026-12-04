@@ -6,7 +6,7 @@ date: 2026-11-17 20:00:00 +0300
 author: Armelle
 image: 'images/le-dernier-survivant-cover.jpg'
 tags: ["Roman","Dystopie","Thriller","Aventure","Romance"]
-featured: true
+featured: false
 toc: true
 ---
 
