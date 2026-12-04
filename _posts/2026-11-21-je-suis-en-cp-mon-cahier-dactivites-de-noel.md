@@ -25,7 +25,7 @@ Date de parution : 4 novembre 2026.
 
 ## Pourquoi on aime Je suis en CP - Mon cahier d'activités de Noël: 50 jeux et quiz - Des recettes - Des comptines?
 
-- Louis a adoré la diversité des exercices : cherche et trouve, sudokus, chemins fléchés, mots croisés, points à relier, dessin, labyrinthes, chemins codés, tableaux à double entrée, cherche et compte, fils emmêlés, sans oublier les autocollants !
+- Louis a adoré la diversité des exercices : jeux d'observation (cherche et trouve, cherche et compte, fils emmêlés), logique (sudokus, chemins codés, tableaux à double entrée), mots et dessin (mots croisés, chemins fléchés, points à relier, labyrinthes)... sans oublier les autocollants !
 - Les solutions sont indiquées en bas de page ou à la fin du cahier. Louis s'approprie même les exercices en créant ses propres codes couleurs, exactement comme le fait sa maîtresse en classe.
 
 Vous pouvez le retrouver ici sur la Fnac: [Je suis en CP - Mon cahier d'activités de Noël: 50 jeux et quiz - Des recettes - Des comptines](https://www.awin1.com/cread.php?awinmid=12665&awinaffid=2658998&ued=https%3A%2F%2Fwww.fnac.com%2Fa23325457%2FJe-Suis-En-CP-Je-suis-en-CP-Mon-cahier-d-activites-de-Noel-Magdalena).
