@@ -6,7 +6,7 @@ date: 2026-11-18 20:00:00 +0300
 author: Armelle
 image: 'images/la-librairie-des-coups-de-coeur.jpeg'
 tags: ["Noel","Roman","Romance"]
-featured: true
+featured: famse
 toc: true
 ---
 

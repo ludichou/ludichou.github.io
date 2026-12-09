@@ -6,7 +6,7 @@ date: 2026-11-19 20:00:00 +0300
 author: Armelle
 image: 'images/marron-le-petit-herisson-qui-aime-coudre-cover.jpg'
 tags: ["Timidité","Amitié","Valeurs"]
-featured: true
+featured: false
 toc: true
 ---
 
