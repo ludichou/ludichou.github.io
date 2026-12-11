@@ -6,7 +6,7 @@ date: 2026-11-20 20:00:00 +0300
 author: Armelle
 image: 'images/crocoulou-mon-corps-cest-le-mien-cover.jpg'
 tags: ["Consentement","Respect","Intimité"]
-featured: true
+featured: false
 toc: true
 ---
 

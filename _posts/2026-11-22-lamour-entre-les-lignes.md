@@ -6,7 +6,7 @@ date: 2026-11-22 20:00:00 +0300
 author: Armelle
 image: 'images/lamour-entre-les-lignes-cover.jpg'
 tags: ["Romance","Noel","Calendrier avent","Young adult"]
-featured: true
+featured: false
 toc: true
 ---
 

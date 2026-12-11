@@ -6,7 +6,7 @@ date: 2026-11-21 20:00:00 +0300
 author: Armelle
 image: 'images/je-suis-en-cp-mon-cahier-dactivites-de-noel-cover.jpg'
 tags: ["CP","Activités","Noel","Jeux"]
-featured: true
+featured: false
 toc: true
 ---
 
