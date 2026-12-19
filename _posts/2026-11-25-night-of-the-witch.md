@@ -6,7 +6,7 @@ date: 2026-11-25 20:00:00 +0300
 author: Armelle
 image: 'images/night-of-the-night-cover.jpg'
 tags: ["Roman","Romantasy","Enemies to lovers"]
-featured: true
+featured: false
 toc: true
 ---
 

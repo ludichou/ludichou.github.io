@@ -6,7 +6,7 @@ date: 2026-11-24 20:00:00 +0300
 author: Armelle
 image: 'images/dis-ours-tu-sors-cover.jpg'
 tags: ["Hiver","Saison","Ours"]
-featured: true
+featured: false
 toc: true
 ---
 

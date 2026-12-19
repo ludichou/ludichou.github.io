@@ -6,7 +6,7 @@ date: 2026-11-27 20:00:00 +0300
 author: Armelle
 image: 'images/the-fate-of-magic-cover.jpg'
 tags: ["Roman","Romantasy"]
-featured: true
+featured: false
 toc: true
 ---
 
