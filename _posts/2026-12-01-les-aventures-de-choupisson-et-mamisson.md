@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Les aventures de Choupisson et Mamisson de Stephanie Graegin.
-description: Louis a aussi beaucoup aimé suivre les aventures de Choupisson et de sa mamie Mamisson — d'ailleurs, il adore faire des balades et promener le chien de sa mamie !
+description: Louis a aussi beaucoup aimé suivre les aventures de Choupisson et de sa mamie Mamisson,  d'ailleurs, il adore faire des balades et promener le chien de sa mamie !
 date: 2026-12-01 20:00:00 +0300
 author: Armelle
 image: 'images/les-aventures-de-choupisson-et-mamisson-cover.jpg'
