@@ -6,7 +6,7 @@ date: 2026-11-28 20:00:00 +0300
 author: Armelle
 image: 'images/ceci-nest-pas-un-livre-cover.jpg'
 tags: ["Valeurs","Amour"]
-featured: true
+featured: false
 toc: true
 ---
 
